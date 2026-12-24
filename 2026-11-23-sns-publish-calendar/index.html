@@ -155,6 +155,20 @@ h1{font-size:26px;font-weight:900;letter-spacing:-.035em;margin:0;text-wrap:bala
 .prop-note{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--c-flag-bg);color:var(--c-flag);font-size:12.5px;line-height:1.55}
 .prop-note b{color:var(--c-flag)}
 .badge-prop{color:var(--c-flag);background:var(--c-flag-bg);border:1px dashed var(--c-flag)}
+.badge-draft{color:#0f766e;background:#e6f6f3;border:1px dashed #0f766e}
+.cal-table tbody tr.row-draft td{background:color-mix(in srgb,#e6f6f3 45%,transparent)}
+.cal-table tbody tr.row-draft td.col-n{border-left:3px dashed #0f766e;color:#0f766e;font-weight:700}
+.draft-lead{font-size:12.5px;color:var(--ink-soft);line-height:1.55;margin:0 0 10px}
+.draft-body{display:flex;gap:12px;margin-top:8px;align-items:flex-start}
+.draft-thumb{flex:0 0 150px;display:block;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.draft-thumb img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.draft-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:12.5px;line-height:1.55}
+.draft-refs ol{margin:4px 0 0;padding-left:18px}
+.draft-refs li{margin:2px 0}
+.draft-refs a{color:var(--accent-ink)}
+@media (max-width:640px){.draft-body{flex-direction:column}.draft-thumb{flex-basis:auto;width:60%}}
+.tile-flag{position:absolute;right:6px;bottom:6px;z-index:2;font-size:10px;font-weight:700;color:#fff;
+  background:rgba(15,118,110,.88);padding:2px 6px;border-radius:4px;pointer-events:none}
 
 
 /* 게시글 내용 토글 */
@@ -290,7 +304,7 @@ footer a{color:inherit}
       <div class="masthead">
         <span class="eyebrow">SNS · 카드뉴스 발행 트래커</span>
         <h1>쏘마지 코스메틱 SNS 발행 캘린더</h1>
-        <p class="masthead-sub">ZISHEL XOMAGE 마스크팩 · 미국 아마존 판매용 영문 계정 <b>@zishelxomage.cosmetic</b>. 2026-09-21에 올린 게시글 <b>3건</b>(발행 완료)과 2026-11-26부터 12-29까지의 게시글 <b>12건</b>의 대표이미지와 캡션을 넣었다. 대표이미지와 캡션은 <a href="https://app.notion.com/p/41e7195a2a6e81bb8544c1ce4aebfe3c" target="_blank" rel="noopener">노션 발행 트래커</a>가 원본이고, 새 게시글은 노션에 등록하면 이 표에 날짜순으로 추가한다. 우측 인스타 그리드는 날짜 역순. (최신 갱신: 2026-12-08, 행사 배치 제안 추가)</p>
+        <p class="masthead-sub">ZISHEL XOMAGE 마스크팩 · 미국 아마존 판매용 영문 계정 <b>@zishelxomage.cosmetic</b>. 2026-09-21에 올린 게시글 <b>3건</b>(발행 완료)과 2026-11-26부터 12-29까지의 게시글 <b>12건</b>의 대표이미지와 캡션을 넣었다. 대표이미지와 캡션은 <a href="https://app.notion.com/p/41e7195a2a6e81bb8544c1ce4aebfe3c" target="_blank" rel="noopener">노션 발행 트래커</a>가 원본이고, 새 게시글은 노션에 등록하면 이 표에 날짜순으로 추가한다. 우측 인스타 그리드는 날짜 역순. (최신 갱신: 2026-12-24, 12/31~2/2 이미지 가안 10건 추가)</p>
       </div>
 
       <div class="stats">
@@ -337,6 +351,7 @@ footer a{color:inherit}
         <span class="legend-item"><span class="legend-dot" style="background:var(--c-edu)"></span>교육·성분·연구</span>
         <span class="legend-item"><span class="legend-dot" style="background:var(--c-doctor)"></span>의사 영상</span>
         <span class="legend-item"><span class="badge badge-prop" style="margin:0">추가 제안</span>점선 줄 = 행사 배치 제안 (미확정)</span>
+        <span class="legend-item"><span class="badge badge-draft" style="margin:0">이미지 가안</span>민트 점선 줄 = 12/31~2/2 대표이미지 가안</span>
       </div>
 
       <section class="month">
@@ -870,34 +885,310 @@ Clinical Interval Care.</p></div><div class="pc-block"><h4>🇰🇷 한글 (참�
         </tbody></table>
       </section>
 
-
-      <section class="month">
-        <h3 class="month-head"><span>행사 연계 제안 · 1~2월 · 2027</span><span class="month-count">제안 6건</span></h3>
+      <section class="month month-draft">
+        <h3 class="month-head"><span>이미지 가안 · 12/31 ~ 2/2</span><span class="month-count">가안 10건</span></h3>
+        <p class="draft-lead">노션 발행 트래커의 12/31~2/2 게시글 10건에 대표이미지 가안을 붙였다. 제품컷 8건은 실제 패키지 사진을 레퍼런스로 넣어 AI로 만든 가안이고, 의사 영상 2건(1/7, 1/28)은 AI를 쓰지 않고 자사 보유 영상의 프레임을 잘라 썼다. 확정 전 가안이므로 노션에는 아직 반영하지 않았다.</p>
         <table class="cal-table"><tbody>
-<tr id="prop-sig1" class="row-proposal">
-<td class="col-n">제안</td>
+<tr id="draft-1231" class="row-draft">
+<td class="col-n">가안</td>
+<td class="col-date">12/31<span class="wd">(목)</span></td>
+<td class="col-cat"><span class="pill pill-seasonal">기념일</span></td>
+<td class="col-title">
+  <details class="row-toggle" open><summary class="row-toggle-sum">365 days. How many were visits?<span class="badge badge-draft">이미지 가안</span><span class="badge badge-deck">AI 가안</span></summary>
+  <div class="title-ko">연말, 새해 인사</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-1231.jpg" target="_blank" rel="noopener"><img src="img/draft-1231.jpg" loading="lazy" alt="12/31 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 한 해를 마무리하는 조용한 새해 인사 컷입니다. 실제 ZISHEL XOMAGE EXO-PDRN 마스크 파우치 한 장이 화이트·민트 그라데이션 배경의 유광 바닥 위에 혼자 서 있고, 상단에는 은빛 컨페티와 보케가 은은하게 흩날립니다. 빨간 크리스마스 톤 대신 클리니컬 럭셔리 톤으로 축하 분위기를 냈고, 위쪽 3분의 1은 '365' 같은 타이포를 넣을 수 있게 비워 두었습니다.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장은 큰 숫자 "365"만 넣고 달력 이미지는 쓰지 않습니다. 2장은 "Not many."만 크게, 여백을 많이 둡니다. 3장은 일상 컷 3장을 작게 나란히(제품 없음), 5장은 로고 PNG 에셋을 쓰고 글자로 치지 않습니다.</div>
+  <div class="scene">출처: AI 가안 (Magnific, 실제 패키지 사진을 레퍼런스로 입력)</div>
+  <div class="draft-refs"><b>레퍼런스 (Freepik)</b><ol><li><a href="https://www.magnific.com/premium-photo/magic-beauty-face-cream-glitter-glow-blue-marble-stone-winter-holiday-time-skincare-moisturizer-luxury-spa-cosmetics_37117650.htm" target="_blank" rel="noopener">Magic beauty face cream and glitter glow on blue marble stone in winter holiday time</a> — 차가운 블루·민트 톤 위에 반짝이를 얹은 겨울 시즌 스킨케어 연출이라, 빨간 크리스마스 톤 없이 축하 분위기를 내는 기준으로 참고했습니다.</li><li><a href="https://www.magnific.com/free-photo/beautiful-silver-stars-background_94965312.htm" target="_blank" rel="noopener">Beautiful silver stars background</a> — 은빛 반짝임과 아웃포커스 보케의 질감 참고용입니다. 배경 상단 컨페티와 보케를 과하지 않게 넣는 기준으로 삼았습니다.</li><li><a href="https://www.magnific.com/premium-photo/bottles-cosmetics-skin-care-new-years-background_325774-4290.jpg" target="_blank" rel="noopener">Bottles of cosmetics for skin care on a New Years background</a> — 스킨케어 제품을 새해 배경에 단독으로 세운 구도 참고용입니다. 제품을 주인공으로 두고 장식은 배경에만 두는 배치를 참고했습니다.</li></ol></div>
+  <div class="prop-note"><b>검수 메모</b> 로고·하단 제품명은 정확히 나옴. 로고 아래 작은 설명 문구와 용량 표기는 AI가 흐리게 지어낸 글자라 최종본은 실물 합성 필요. 노션 지시는 카드별 타이포(365 등) 중심이라 이 이미지는 커버 배경용.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>December 31.
+365 days.
+
+How many of them were visits?
+
+Count them. Not many.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>12월 31일.
+365일.
+
+그중 방문한 날은 며칠이었나요?
+
+세어 보면 많지 않습니다.</p></div></div></details></details></td>
+<td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e81e6a4bde3ff49d2269e" target="_blank" rel="noopener">노션 →</a></td>
+</tr>
+<tr id="draft-0105" class="row-draft">
+<td class="col-n">가안</td>
+<td class="col-date">1/5<span class="wd">(화)</span></td>
+<td class="col-cat"><span class="pill pill-edu">제품 연구</span></td>
+<td class="col-title">
+  <details class="row-toggle" open><summary class="row-toggle-sum">One pouch. One sheet. 30 g.<span class="badge badge-draft">이미지 가안</span><span class="badge badge-deck">AI 가안</span></summary>
+  <div class="title-ko">마스크팩 제품컷 2 (확정 패키지, 박스)</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-0105.jpg" target="_blank" rel="noopener"><img src="img/draft-0105.jpg" loading="lazy" alt="1/5 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 확정 패키지인 민트 그라데이션 단상자(뚜껑 닫힘)와 실버-민트 파우치 1장을 나란히 세운 히어로 패키지컷입니다. 투명 아크릴 블록 위에 올리고 민트 바닥과 화이트 배경으로 클리니컬 럭셔리 톤을 냈으며, 상단 1/3은 타이포를 얹을 수 있게 비워 두었습니다. 카드 2장 "다섯 장이면 150 g, 얇은 단상자 하나" 문장과 짝을 이루는 컷입니다.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장은 파우치 1장 정면(투명 PNG 목업), 2장은 얇은 단상자와 파우치 1장을 나란히 두고 박스 뚜껑은 열지 않음, 3장은 파우치 앞면 상단 확대(글자가 흐리면 로고 PNG로 다시 얹기), 5장은 로고 PNG 에셋 사용. 손이 나올 경우 네일아트 없는 맨손톱.</div>
+  <div class="scene">출처: AI 가안 (Magnific, 실제 패키지 사진을 레퍼런스로 입력)</div>
+  <div class="draft-refs"><b>레퍼런스 (Freepik)</b><ol><li><a href="https://www.magnific.com/free-photo/high-angle-serum-bottle-with-green-background_22114633.htm" target="_blank" rel="noopener">High angle serum bottle with green background</a> — 민트-그린 단색 배경에 부드러운 그림자를 둔 미니멀 스킨케어 제품컷으로, 색감과 조명 톤 참고용입니다.</li><li><a href="https://www.magnific.com/free-photo/sustainability-concept-with-blank-geometric-forms-growing-plant_15033584.htm" target="_blank" rel="noopener">Sustainability concept with blank geometric forms and growing plant</a> — 기하학 블록을 받침으로 쓴 연출과 깔끔한 여백 구성이 아크릴 블록 세트 구도에 참고가 됩니다.</li><li><a href="https://www.magnific.com/premium-photo/perfume-bottle-pedestal-green-turquoise-background-with-copy-space_289359590.htm" target="_blank" rel="noopener">Perfume bottle on a pedestal on a green turquoise background with copy space</a> — 청록 배경에 제품을 받침 위에 올리고 상단에 카피 여백을 둔 세로형 구도로, 타이포 공간 배치 참고용입니다.</li></ol></div>
+  <div class="prop-note"><b>검수 메모</b> 박스·파우치 로고, 그라데이션, 사각 라인 패턴은 실물과 같음. 효능 체크 항목 같은 작은 문구는 부정확할 수 있고, 박스 비율이 실물보다 가로로 넓어 보임 → 확정본은 실물 사진 권장.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>One pouch. One sheet. 30 g.
+That's the whole pack.
+
+Five of them: 150 g, in one thin carton.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>파우치 하나. 시트 한 장. 30 g.
+이 팩은 이게 전부입니다.
+
+다섯 장이면 150 g, 얇은 단상자 하나입니다.</p></div></div></details></details></td>
+<td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e81a89088d9ea9c54e501" target="_blank" rel="noopener">노션 →</a></td>
+</tr>
+<tr id="draft-0107" class="row-draft">
+<td class="col-n">가안</td>
 <td class="col-date">1/7<span class="wd">(목)</span></td>
 <td class="col-cat"><span class="pill pill-doctor">의사 영상</span></td>
 <td class="col-title">
-  <details class="row-toggle"><summary class="row-toggle-sum">Signature 1 · Dr. Sophie Lamprecht<span class="badge badge-prop">추가 제안</span></summary>
-  <div class="title-ko">시그니처 1: 의사, 클리닉 → Dr. Sophie Lamprecht 영상으로 확정 제안</div>
-  <div class="scene">노션 기존 슬롯 1/7(목) | 소재 확정 제안</div>
-  <div class="prop-note"><b>소재</b> Dr. Sophie Lamprecht 영상 3편 (Aerolase / Dermapen / MedDrop Air, 2025-03). 이름과 인스타 계정(@dok.sophie)이 확인된 유일한 의사.<br><b>주의</b> 시술용 ZISHEL XOMAGE 영상이므로 “클리닉의 XOMAGE → 집에서 이어가는 인터벌 케어” 흐름으로. 초상권·게시 동의 확인 필요.</div></details></td>
+  <details class="row-toggle" open><summary class="row-toggle-sum">We asked one question.<span class="badge badge-draft">이미지 가안</span><span class="badge badge-ok">자사 영상</span></summary>
+  <div class="title-ko">시그니처 1: 의사, 클리닉 (인터뷰)</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-0107.jpg" target="_blank" rel="noopener"><img src="img/draft-0107.jpg" loading="lazy" alt="1/7 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 자사 보유 영상 <b>Dr. Sophie Lamprecht × ZISHEL XOMAGE (MedDrop Air, 2025-03)</b> 28초 지점 프레임. 의사가 정면을 보며 마스크를 쓰는 장면. AI 생성 없음, 크롭만 함.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장(커버)은 질문 글자만, 인물 사진 없음. 2장: 의사 프로필 사진(보유 자산, 사용 동의 확인) → 이 프레임을 2장 후보로 제안. 3장: 인용문만 크게. 5장: 로고 PNG.</div>
+  <div class="scene">출처: 자사 영상 프레임 · 대체 후보: T.E.S.S 2026 Seoul 발표 영상의 연사 타이틀 카드 (Dr. Javier Quildran, Dr. Kyu Hwa Jung)</div>
+  
+  <div class="prop-note"><b>주의</b> 원본이 480p라 화질 낮음(최종본은 원본 고화질 파일 요청). 시술용(프로) 라인 영상이므로 “클리닉의 XOMAGE → 집에서 이어가는 인터벌 케어” 흐름으로. 초상권·게시 동의, FTC 관계 표기 확인. 노션 캡션의 Dr. [Name]·발언 원문 자리는 아직 비어 있음.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>We asked one question.
+"Would you use it right after a procedure?"
+
+Dr. [Name]
+[Clinic], [City]
+"[Answer, quoted verbatim after written approval]"
+
+Why we asked: the hours right after a visit are the most delicate ones.
+A product made for that window should be heard first by the people who work in it every day.
+
+This is the practitioner's personal opinion, shared in an interview. [Relationship disclosure, to be confirmed]
+
+ZISHEL XOMAGE EXO-PDRN Mask
+Available now on Amazon. Link in bio.
+
+Not daily skincare. Clinical Interval Care.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>우리는 질문 하나를 던졌습니다.
+"시술 직후에 이 마스크를 쓰시겠습니까?"
+
+[이름] 원장
+[클리닉], [도시]
+"[답변, 서면 승인 후 원문 그대로]"
+
+이 질문을 한 이유: 방문 직후의 시간은 가장 민감한 시간입니다.
+그 구간을 위한 제품이라면, 그곳에서 매일 일하는 분들의 말을 가장 먼저 들어야 한다고 생각했습니다.
+
+인터뷰에서 나온 시술자 개인의 의견입니다. [관계 표기, 지쉘 확인 후 기입]
+
+ZISHEL XOMAGE EXO-PDRN 마스크팩
+아마존에서 만나 보세요. 프로필 링크를 확인하세요.
+
+데일리 스킨케어가 아닙니다. 클리니컬 인터벌 케어입니다.</p></div></div></details></details></td>
 <td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
-<td class="col-link"><a href="../2026-12-08-event-upload-plan/">배치안 →</a></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e818bafddee4dc6df2dc8" target="_blank" rel="noopener">노션 →</a></td>
 </tr>
-<tr id="prop-sig2" class="row-proposal">
-<td class="col-n">제안</td>
+<tr id="draft-0112" class="row-draft">
+<td class="col-n">가안</td>
+<td class="col-date">1/12<span class="wd">(화)</span></td>
+<td class="col-cat"><span class="pill pill-sale">공지</span></td>
+<td class="col-title">
+  <details class="row-toggle" open><summary class="row-toggle-sum">Now available.<span class="badge badge-draft">이미지 가안</span><span class="badge badge-deck">AI 가안</span></summary>
+  <div class="title-ko">마스크팩 홍보 (출시 후)</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-0112.jpg" target="_blank" rel="noopener"><img src="img/draft-0112.jpg" loading="lazy" alt="1/12 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 출시 후 커버(1장)용 가안입니다. 실제 ZISHEL XOMAGE EXO-PDRN 마스크 파우치 여러 장을 사선으로 부채꼴처럼 펼쳐 놓고, 은색에서 민트로 넘어가는 그라데이션 호일 위에 맑은 물방울을 얹었습니다. 바닥에는 은은한 아쿠아 빛 반사를 깔아, 프리미엄하면서도 생동감 있는 '지금 만나보세요' 분위기를 냈습니다. 위쪽 1/3은 타이포를 넣을 수 있게 비워 두었습니다.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장은 확정 패키지 정면만, 뚜껑 연 박스 금지, 배경 없음. 2·3장은 제품 없이 글자만. 4장은 단상자 1개와 파우치 1장만 내밀기. 5장은 판매처 한 줄과 로고 PNG 에셋(글자로 타이핑하지 않음).</div>
+  <div class="scene">출처: AI 가안 (Magnific, 실제 패키지 사진을 레퍼런스로 입력)</div>
+  <div class="draft-refs"><b>레퍼런스 (Freepik)</b><ol><li><a href="https://www.magnific.com/premium-photo/hydrating-facial-mask-sachets-with-dripping-blue-serum_425211571.htm" target="_blank" rel="noopener">Hydrating facial mask sachets with dripping blue serum</a> — 마스크 파우치 여러 장을 겹쳐 배치하고 아쿠아 톤 수분감을 더한 구도가 이번 출시 후 홍보 커버의 구성과 톤에 가장 가깝습니다.</li><li><a href="https://www.magnific.com/free-photo/collection-aluminum-products-packaging_69845457.htm" target="_blank" rel="noopener">Collection of aluminum products packaging</a> — 은색 호일 패키지의 금속 하이라이트와 부드러운 스튜디오 조명을 참고하기 좋아, 파우치의 실버 그라데이션 질감을 살리는 데 썼습니다.</li><li><a href="https://www.magnific.com/free-photo/high-angle-round-water-drops-surface_9639067.htm" target="_blank" rel="noopener">High angle of round water drops on surface</a> — 맑고 동그란 물방울 디테일을 참고했습니다. 과하지 않게 수분과 진정 느낌을 주는 미니멀한 연출입니다.</li></ol></div>
+  <div class="prop-note"><b>검수 메모</b> 로고와 제품명은 또렷함. 요청은 5장이었으나 파우치 4장으로 나옴. 노션 1장 지시(확정 패키지 정면만, 배경 없음)보다 연출이 많아, 노션 지시를 따르면 0105 컷을 1장으로 쓰고 이 컷은 4장용으로 돌리는 것을 권장.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>Now available.
+The hours right after a visit are the most delicate ones. What fills them?
+
+A minimal, calming routine starts there.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>지금 만나보세요.
+방문 직후의 시간은 가장 민감한 시간입니다. 그 시간을 무엇으로 채우시나요?
+
+최소한의 진정 루틴은 거기서 시작합니다.</p></div></div></details></details></td>
+<td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e817f8092cb7de101a731" target="_blank" rel="noopener">노션 →</a></td>
+</tr>
+<tr id="draft-0114" class="row-draft">
+<td class="col-n">가안</td>
+<td class="col-date">1/14<span class="wd">(목)</span></td>
+<td class="col-cat"><span class="pill pill-edu">제품 연구</span></td>
+<td class="col-title">
+  <details class="row-toggle" open><summary class="row-toggle-sum">Lift it. Look at the sheet.<span class="badge badge-draft">이미지 가안</span><span class="badge badge-deck">AI 가안</span></summary>
+  <div class="title-ko">시트, 제형 클로즈업 1</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-0114.jpg" target="_blank" rel="noopener"><img src="img/draft-0114.jpg" loading="lazy" alt="1/14 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 맨손톱의 엄지와 검지로 개봉한 ZISHEL XOMAGE 파우치에서 에센스를 머금은 반투명 시트를 들어 올리는 접사 컷입니다. 역광이 시트를 통과하며 섬유 결과 맑은 세럼 방울이 드러나고, 시트 끝에서 한 방울이 떨어집니다. 연한 민트화이트 단색 배경에 상단 1/3 여백을 두어 커버 문구 'Lift it. Look at the sheet.'를 얹을 수 있게 했습니다.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장: 시트를 손가락 두 개로 들어 올린 접사, 맨손톱(네일아트 없음), 배경 없음 또는 단색. 2장: 펼친 시트 한 장 전체(가장자리까지). 3·4장은 글자만, 5장은 로고 PNG 에셋 사용.</div>
+  <div class="scene">출처: AI 가안 (Magnific, 실제 패키지 사진을 레퍼런스로 입력)</div>
+  <div class="draft-refs"><b>레퍼런스 (Freepik)</b><ol><li><a href="https://www.magnific.com/premium-ai-image/hand-holds-minimalist-facial-mask-sunlit-room-calm-afternoon_416661472.htm" target="_blank" rel="noopener">Hand holds a minimalist facial mask in a sunlit room</a> — 한 손으로 시트를 들어 올린 구도와 부드러운 자연광 무드가 1장 '들어 올린 시트' 지시와 맞음</li><li><a href="https://www.magnific.com/free-photo/front-view-woman-holding-face-mask_7797134.htm" target="_blank" rel="noopener">Front view of woman holding face mask</a> — 손가락으로 시트를 집어 펼쳐 보이는 동작과 미니멀한 단색 배경, 깨끗한 톤 참고</li><li><a href="https://www.magnific.com/premium-ai-image/texture-serum-gel-transparent-cream-with-bubbles-background-transparent-cosmet_333263702.htm" target="_blank" rel="noopener">Texture of serum or gel transparent cream with bubbles</a> — 투명 에센스의 방울감·광택 표현 레퍼런스로 시트 위 세럼 방울 묘사에 활용</li></ol></div>
+  <div class="prop-note"><b>검수 메모</b> 맨손톱, 손가락 정상, 시트 결·세럼 방울은 브리프대로. 파우치 하단 효능 아이콘 문구는 실물과 다를 수 있어 화장품 표현 검수 시 잘라내거나 리터칭 필요.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>Lift it. Now look closer at the sheet. One sheet. 30 g. In one piece.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>들어 올려 보세요. 이제 시트를 가까이서 보세요. 시트 한 장, 30 g, 한 장으로 이어진 시트.</p></div></div></details></details></td>
+<td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e811988a9f14fdf1b2eed" target="_blank" rel="noopener">노션 →</a></td>
+</tr>
+<tr id="draft-0119" class="row-draft">
+<td class="col-n">가안</td>
+<td class="col-date">1/19<span class="wd">(화)</span></td>
+<td class="col-cat"><span class="pill pill-sale">공지</span></td>
+<td class="col-title">
+  <details class="row-toggle" open><summary class="row-toggle-sum">It's here.<span class="badge badge-draft">이미지 가안</span><span class="badge badge-deck">AI 가안</span></summary>
+  <div class="title-ko">마스크팩 출시 공개 (확정 패키지)</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-0119.jpg" target="_blank" rel="noopener"><img src="img/draft-0119.jpg" loading="lazy" alt="1/19 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 닫힌 민트 그라데이션 단상자를 정면으로 세우고, 실버-민트 파우치 한 장을 앞에 기대 세웠습니다. 흰 원형 단상 위에 놓고 위에서 민트빛 스포트라이트를 비추며, 뒤로 흘러내리는 시폰 천으로 '공개'하는 느낌을 냈습니다. 위쪽 3분의 1은 커버 문구(It's here. / ZISHEL XOMAGE Mask Pack)가 들어갈 자리로 비워 두었습니다.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장 커버: 얇은 단상자 정면 + 파우치 1장, 뚜껑 열린 박스 금지, 배경 없음. 2장은 글자만, 3~5장은 큰 번호(1, 2, 3)에 한두 줄씩 같은 틀로 반복, 6장은 날짜·시간·판매처 세 줄과 로고 PNG 에셋(타이핑 금지).</div>
+  <div class="scene">출처: AI 가안 (Magnific, 실제 패키지 사진을 레퍼런스로 입력)</div>
+  <div class="draft-refs"><b>레퍼런스 (Freepik)</b><ol><li><a href="https://www.magnific.com/premium-photo/perfume-bottle-pedestal-green-turquoise-background-with-copy-space_289359590.htm" target="_blank" rel="noopener">Perfume bottle on a pedestal, green-turquoise background with copy space</a> — 민트·청록 톤 배경에 제품 하나를 단상 위에 올리고 위쪽을 문구 자리로 비운 구도가 커버 레이아웃과 같습니다.</li><li><a href="https://www.magnific.com/free-photo/collection-aluminum-products-packaging_69845455.htm" target="_blank" rel="noopener">Collection of aluminum products packaging</a> — 실버 알루미늄 포장의 반사와 질감이 잘 보이는 사진이라 파우치의 메탈릭 표현을 맞출 때 참고하기 좋습니다.</li><li><a href="https://www.magnific.com/free-photo/creative-arrangement-minimalist-podium_13959565.htm" target="_blank" rel="noopener">Creative arrangement of minimalist podium</a> — 군더더기 없는 원형 단상과 부드러운 그림자로 깔끔한 클리니컬 럭셔리 무드를 잡는 데 참고했습니다.</li></ol></div>
+  <div class="prop-note"><b>검수 메모</b> 박스 닫힘, 파우치 1장, 손 없음. 노션 지시는 배경 없음이라 누끼가 필요하면 배경 제거 후 사용. 박스 하단 작은 문구는 원본 확대 검수 필요.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>It's here.
+The days between visits now have their own mask.
+
+ZISHEL XOMAGE Mask Pack, now open.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>드디어 열었습니다.
+시술과 시술 사이의 날들에도 이제 전용 마스크가 있습니다.
+
+ZISHEL XOMAGE 마스크팩, 오늘 공개합니다.</p></div></div></details></details></td>
+<td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e81f993ccdd6a8f19cfa6" target="_blank" rel="noopener">노션 →</a></td>
+</tr>
+<tr id="draft-0121" class="row-draft">
+<td class="col-n">가안</td>
+<td class="col-date">1/21<span class="wd">(목)</span></td>
+<td class="col-cat"><span class="pill pill-edu">제품 연구</span></td>
+<td class="col-title">
+  <details class="row-toggle" open><summary class="row-toggle-sum">How to use · Step 1<span class="badge badge-draft">이미지 가안</span><span class="badge badge-deck">AI 가안</span></summary>
+  <div class="title-ko">사용법 1 (꺼내서 붙이고 떼기까지 순서, 시간)</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-0121.jpg" target="_blank" rel="noopener"><img src="img/draft-0121.jpg" loading="lazy" alt="1/21 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 카드뉴스 2장 '1. 파우치를 열어 시트를 꺼내 천천히 펼칩니다'에 쓸 손 접사 가안입니다. 맨손톱의 두 손이 흰 대리석 세면대 위에서 실버-민트 그라데이션 ZISHEL XOMAGE 파우치를 뜯고, 반투명 흰 시트 끝이 살짝 보이도록 했습니다. 상단 1/3은 단계 번호와 한 줄 문구를 넣을 수 있게 비워 두었습니다.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장은 EP 01~05와 같은 시리즈 커버 틀, 2~5장은 큰 단계 번호와 한 줄 문구에 손 접사 4컷(파우치 열기, 펼치기, 얼굴에 맞추기, 떼기)입니다. 맨손톱에 네일아트는 없고, 얼굴이 나오면 흰 민소매에 배경 없음. 4장 시간 칸은 빈칸, 6장은 로고 PNG 에셋을 씁니다.</div>
+  <div class="scene">출처: AI 가안 (Magnific, 실제 패키지 사진을 레퍼런스로 입력)</div>
+  <div class="draft-refs"><b>레퍼런스 (Freepik)</b><ol><li><a href="https://www.magnific.com/premium-photo/hand-holding-moisturising-face-mask-isolated-gray-background_51634225.htm" target="_blank" rel="noopener">Hand holding moisturising face mask isolated on gray background</a> — 한 손으로 마스크 파우치를 든 미니멀 접사 구도와 무채색 배경이 브랜드 톤과 같고, 단계 카드의 손 접사 기준으로 쓰기 좋습니다.</li><li><a href="https://www.magnific.com/premium-photo/woman-holding-hands-tissue-facial-mask-ready-use-white-wall_9042010.htm" target="_blank" rel="noopener">Woman holding in the hands tissue facial mask ready to use on white wall</a> — 두 손으로 시트를 펼쳐 드는 동작이 '펼치기' 단계(2장)와 같고, 흰 배경과 부드러운 조명도 참고할 만합니다.</li><li><a href="https://www.magnific.com/premium-photo/skincare-texture-application-set-with-hands-applying-cream-serum-sheet-mask_427491313.htm" target="_blank" rel="noopener">Skincare texture and application set with hands applying cream serum and sheet mask</a> — 손 동작을 단계별로 나눠 보여주는 세트 구성이라, 손 접사 4컷을 한 시리즈로 맞추는 데 참고할 수 있습니다.</li></ol></div>
+  <div class="prop-note"><b>검수 메모</b> 두 손, 맨손톱, 손가락 정상. 뜯는 위치가 상단 노치가 아닌 오른쪽 위 모서리이고, 실물에 없는 사각 라인 그래픽이 들어가 있어 실물과 대조 필요.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>Inside the Interval: EP 06
+
+Five steps.
+One sheet.
+
+Open the pouch. Unfold the sheet slowly.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>Inside the Interval: EP 06
+
+다섯 단계.
+시트 한 장.
+
+파우치를 열어 시트를 천천히 펼칩니다.</p></div></div></details></details></td>
+<td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e81099746e551b028d0c5" target="_blank" rel="noopener">노션 →</a></td>
+</tr>
+<tr id="draft-0126" class="row-draft">
+<td class="col-n">가안</td>
+<td class="col-date">1/26<span class="wd">(화)</span></td>
+<td class="col-cat"><span class="pill pill-edu">제품 연구</span></td>
+<td class="col-title">
+  <details class="row-toggle" open><summary class="row-toggle-sum">A few quiet minutes.<span class="badge badge-draft">이미지 가안</span><span class="badge badge-deck">AI 가안</span></summary>
+  <div class="title-ko">착용컷 1 (모델이 마스크를 붙인 모습)</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-0126.jpg" target="_blank" rel="noopener"><img src="img/draft-0126.jpg" loading="lazy" alt="1/26 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 휴대폰을 엎어 두고 조명을 낮춘 뒤 시트 한 장만 붙인 고요한 몇 분을 담은 커버 컷입니다. 흰 민소매 차림의 모델이 반투명 흰 시트 마스크를 붙이고 정면을 향해 눈을 감은 채 쉬고 있으며, 회색에서 옅은 민트로 넘어가는 단색 배경에 머리 위 여백을 넉넉히 두어 나중에 글자를 얹을 수 있게 했습니다.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장: 마스크팩을 붙인 모델의 정면 상반신, 흰 민소매, 단색 배경(배경 없음), 맨손톱(네일아트 없음), 로고 노출 없음. 4장은 같은 모델의 측면이나 눈 감은 컷, 2·3장은 글자만, 5장은 로고 PNG를 씁니다.</div>
+  <div class="scene">출처: AI 가안 (Magnific, 실제 패키지 사진을 레퍼런스로 입력)</div>
+  <div class="draft-refs"><b>레퍼런스 (Freepik)</b><ol><li><a href="https://www.magnific.com/free-photo/woman-with-hydration-face-mask_5500528.htm" target="_blank" rel="noopener">Woman with hydration face mask</a> — 반투명 시트 마스크를 붙인 정면 얼굴과 깔끔한 단색 배경이 1장 착용컷의 기본 구도와 같습니다.</li><li><a href="https://www.magnific.com/free-photo/portrait-young-woman-wearing-face-mask_22379751.htm" target="_blank" rel="noopener">Portrait of a young woman wearing a face mask</a> — 상반신 프레이밍과 부드러운 스튜디오 조명이 맞아서, 시트가 얼굴에 붙은 모습과 어깨선까지 담는 비율의 참고로 씁니다.</li><li><a href="https://www.magnific.com/free-photo/vertical-portrait-sensual-beautiful-woman-thoughtfully-closing-her-eyes_22540307.htm" target="_blank" rel="noopener">Vertical portrait of sensual beautiful woman thoughtfully closing her eyes</a> — 눈을 감고 가만히 쉬는 표정과 세로 구도가 '조용한 방과 가만히 있는 몇 분'이라는 캡션 무드에 맞습니다.</li></ol></div>
+  <div class="prop-note"><b>검수 메모</b> 노션 1장 지시(로고 노출 없음)에 따라 파우치는 넣지 않음. 시트 턱·볼 가장자리가 들떠 보여 실제 시트 모양과 같은지 확인 필요. AI 인물이므로 실제 착용 사진이 생기면 교체 권장.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>Phone face down. Lights low. One sheet, on. No steps to count. No schedule to check.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>휴대폰은 엎어 두고, 조명은 낮추고, 시트 한 장을 붙입니다. 세어 볼 단계도, 확인할 일정도 없습니다.</p></div></div></details></details></td>
+<td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e81828d20c8cbd1025ce1" target="_blank" rel="noopener">노션 →</a></td>
+</tr>
+<tr id="draft-0128" class="row-draft">
+<td class="col-n">가안</td>
 <td class="col-date">1/28<span class="wd">(목)</span></td>
 <td class="col-cat"><span class="pill pill-doctor">의사 영상</span></td>
 <td class="col-title">
-  <details class="row-toggle"><summary class="row-toggle-sum">Signature 2 · T.E.S.S 2026 Seoul<span class="badge badge-prop">추가 제안</span></summary>
-  <div class="title-ko">시그니처 2: 심포지엄 의사 발표·인터뷰에서 선별</div>
-  <div class="scene">노션 기존 슬롯 1/28(목) | 소재 후보</div>
-  <div class="prop-note"><b>소재</b> T.E.S.S 2026 in Seoul (2026-06-20) 의사 발표 8편·인터뷰 4편·스케치 영상.<br><b>확인</b> 의사별 소속 클리닉·인스타 계정은 해외영업팀 확인 후 확정, 게시 동의 범위 확인.</div></details></td>
+  <details class="row-toggle" open><summary class="row-toggle-sum">Day 0. A quiet room. A sheet, unfolded.<span class="badge badge-draft">이미지 가안</span><span class="badge badge-ok">자사 영상</span></summary>
+  <div class="title-ko">시그니처 2: 의사, 클리닉 (시술 직후 적용 장면)</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-0128.jpg" target="_blank" rel="noopener"><img src="img/draft-0128.jpg" loading="lazy" alt="1/28 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 자사 보유 영상 <b>Dr. Sophie Lamprecht × ZISHEL XOMAGE (MedDrop Air, 2025-03)</b> 77초 지점 프레임. 장갑 낀 손으로 시트를 펼치는 장면이라 노션 커버 문장 “A quiet room. A sheet, unfolded.”와 그대로 맞음. 2·3장 후보로 80초 지점(환자 얼굴에 시트를 얹는 장면) 프레임도 함께 둠.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장: 영상 첫 프레임 또는 대표 사진, 글자 최소. 2·3장: 받은 자료 그대로(색 보정 최소, 피부 보정 금지). 화질이 낮으면 AI 재생성 없이 자료 재요청. 4장 글자만, 5장 로고 PNG.</div>
+  <div class="scene">출처: 자사 영상 프레임 · 2·3장 후보 <a href="img/draft-0128-alt.jpg" target="_blank" rel="noopener">80초 프레임 보기</a></div>
+  
+  <div class="prop-note"><b>주의</b> 80초 프레임에는 환자 얼굴이 나오므로 얼굴 사용 동의 확인 전에는 쓰지 않음. 480p 원본이라 최종본은 고화질 원본 요청. 시술용(프로) 라인 영상. 시그니처 1과 같은 의사이므로, 다른 의사를 원하면 T.E.S.S 2026 Seoul 영상(용량이 커서 썸네일만 확인함)에서 선별.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>Day 0.
+[Clinic], [City].
+
+The procedure is over.
+The interval starts in this room.
+
+A quiet room. A sheet, unfolded.
+[One-line description of what the video or photo shows, scene only]
+No filter. No rush.
+The most delicate hours after a visit, shown as they are.
+
+Filmed at [Clinic] with Dr. [Name].
+[Relationship disclosure and model consent, to be confirmed]
+
+ZISHEL XOMAGE EXO-PDRN Mask
+Available now on Amazon. Link in bio.
+
+Not daily skincare. Clinical Interval Care.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>0일차.
+[클리닉], [도시].
+
+시술은 끝났습니다.
+인터벌은 이 방에서 시작됩니다.
+
+조용한 방. 펼쳐지는 시트 한 장.
+[영상 또는 사진이 보여 주는 장면 한 줄, 장면만 설명]
+필터도, 서두름도 없습니다.
+방문 직후의 가장 민감한 시간을 있는 그대로 담았습니다.
+
+[클리닉]에서 [이름] 원장과 함께 촬영했습니다.
+[관계 표기와 모델 동의, 지쉘 확인 후 기입]
+
+ZISHEL XOMAGE EXO-PDRN 마스크팩
+아마존에서 만나 보세요. 프로필 링크를 확인하세요.
+
+데일리 스킨케어가 아닙니다. 클리니컬 인터벌 케어입니다.</p></div></div></details></details></td>
 <td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
-<td class="col-link"><a href="../2026-12-08-event-upload-plan/">배치안 →</a></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e81518006dba8dfb50d6b" target="_blank" rel="noopener">노션 →</a></td>
 </tr>
+<tr id="draft-0202" class="row-draft">
+<td class="col-n">가안</td>
+<td class="col-date">2/2<span class="wd">(화)</span></td>
+<td class="col-cat"><span class="pill pill-edu">제품 연구</span></td>
+<td class="col-title">
+  <details class="row-toggle" open><summary class="row-toggle-sum">Look at the pouch.<span class="badge badge-draft">이미지 가안</span><span class="badge badge-deck">AI 가안</span></summary>
+  <div class="title-ko">시트, 제형 클로즈업 2</div>
+  <div class="draft-body"><a class="draft-thumb" href="img/draft-0202.jpg" target="_blank" rel="noopener"><img src="img/draft-0202.jpg" loading="lazy" alt="2/2 이미지 가안"></a>
+  <div class="draft-info"><div class="draft-concept"><b>가안 컨셉</b> 실물 파우치(실버에서 민트로 넘어가는 그라데이션 포일)의 앞면을 가까이 찍은 접사입니다. 뜯긴 윗모서리에서 투명한 에센스 한 방울이 늘어지며 떨어지는 슬로모션 느낌을 아쿠아 민트 배경 위에 담았습니다. 위쪽 3분의 1은 'Look at the pouch. Three marks: P0 · L · 2.' 같은 카드 문구를 넣을 수 있도록 비워 두었습니다.</div>
+  <div class="draft-vis"><b>노션 비주얼 지시</b> 1장: 파우치 앞면의 코드 부분만 확대한 접사로, 파우치 1장만 사용합니다(5장들이 박스 아님). 2~4장: 코드 글자를 하나씩 크게(P0, L, 2) 같은 틀로 반복합니다. 5장: 로고 PNG 에셋을 쓰고 글자로 타이핑하지 않습니다.</div>
+  <div class="scene">출처: AI 가안 (Magnific, 실제 패키지 사진을 레퍼런스로 입력)</div>
+  <div class="draft-refs"><b>레퍼런스 (Freepik)</b><ol><li><a href="https://www.magnific.com/free-photo/view-aluminum-product-packaging_69845502.htm" target="_blank" rel="noopener">View of aluminum product packaging</a> — 은색 알루미늄 포장재를 미니멀하게 접사한 컷입니다. 파우치 앞면을 가까이 찍는 구도와 금속 질감 표현의 참고용입니다.</li><li><a href="https://www.magnific.com/premium-photo/dripping-natural-essential-oil-into-bottle-blue-background-skin-care-treatment-acne-healing_418562311.htm" target="_blank" rel="noopener">Dripping natural essential oil into bottle on blue background</a> — 청록 배경에서 제형 한 방울이 떨어지는 순간을 잡은 매크로 컷입니다. 에센스가 늘어지는 슬로모션 연출과 조명의 참고용입니다.</li><li><a href="https://www.magnific.com/free-photo/abstract-turquoise-smooth-texture-backdrop_4118218.htm" target="_blank" rel="noopener">Abstract turquoise smooth texture backdrop</a> — 부드러운 아쿠아·터쿼이즈 단색 배경입니다. 브랜드 민트 톤(#3fb8a6 계열)의 배경 그라데이션과 여백의 참고용입니다.</li></ol></div>
+  <div class="prop-note"><b>검수 메모</b> 로고·제품명은 정확함. 노션 1장 지시는 코드(P0 · L · 2) 접사인데 실물 인쇄 여부가 미확인이라 코드를 지어내지 않음 → 코드가 인쇄된 실물 사진을 받으면 교체. 작은 설명 문구는 리터칭 필요.</div></div></div>
+  <details class="pc-toggle"><summary>게시글 내용 보기</summary><div class="pc-body"><div class="pc-block"><h4>🇬🇧 English</h4><p>Look at the pouch. Three marks: P0 · L · 2. None of them are random.
+
+#xomagecosmetic #ziehel #zishelxomage #xomage #exosomas</p></div><div class="pc-block"><h4>🇰🇷 한글 (참고용)</h4><p>파우치를 보세요. 세 개의 표기, P0 · L · 2. 아무렇게나 붙인 게 아닙니다.</p></div></div></details></details></td>
+<td class="col-mag"><span style="color:var(--ink-faint);font-size:12px">—</span></td>
+<td class="col-link"><a href="https://app.notion.com/p/4217195a2a6e81869631f26daba9a7ff" target="_blank" rel="noopener">노션 →</a></td>
+</tr>
+        </tbody></table>
+      </section>
+
+
+
+      <section class="month">
+        <h3 class="month-head"><span>행사 연계 제안 · 1~2월 · 2027</span><span class="month-count">제안 4건 · 1/7·1/28은 위 가안으로 이동</span></h3>
+        <table class="cal-table"><tbody>
 <tr id="prop-sig3" class="row-proposal">
 <td class="col-n">제안</td>
 <td class="col-date">2/11<span class="wd">(목)</span></td>
@@ -1132,6 +1423,46 @@ Clinical Interval Care.</p></div></div></details></details></td>
 <span class="tile-img"><img src="대표이미지 경로" loading="lazy" alt=""></span>
 </a>
 -->
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e81869631f26daba9a7ff" target="_blank" rel="noopener" data-row="draft-0202">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">2/2</span><span class="cap-cat pill pill-edu">제품 연구</span></span><span class="cap-en">Look at the pouch.</span><span class="cap-ko">시트, 제형 클로즈업 2</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-0202.jpg" loading="lazy" alt=""></span></a>
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e81518006dba8dfb50d6b" target="_blank" rel="noopener" data-row="draft-0128">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">1/28</span><span class="cap-cat pill pill-doctor">의사 영상</span></span><span class="cap-en">Day 0. A quiet room. A sheet, unfolded.</span><span class="cap-ko">시그니처 2: 의사, 클리닉 (시술 직후 적용 장면)</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-0128.jpg" loading="lazy" alt=""></span></a>
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e81828d20c8cbd1025ce1" target="_blank" rel="noopener" data-row="draft-0126">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">1/26</span><span class="cap-cat pill pill-edu">제품 연구</span></span><span class="cap-en">A few quiet minutes.</span><span class="cap-ko">착용컷 1 (모델이 마스크를 붙인 모습)</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-0126.jpg" loading="lazy" alt=""></span></a>
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e81099746e551b028d0c5" target="_blank" rel="noopener" data-row="draft-0121">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">1/21</span><span class="cap-cat pill pill-edu">제품 연구</span></span><span class="cap-en">How to use · Step 1</span><span class="cap-ko">사용법 1 (꺼내서 붙이고 떼기까지 순서, 시간)</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-0121.jpg" loading="lazy" alt=""></span></a>
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e81f993ccdd6a8f19cfa6" target="_blank" rel="noopener" data-row="draft-0119">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">1/19</span><span class="cap-cat pill pill-sale">공지</span></span><span class="cap-en">It's here.</span><span class="cap-ko">마스크팩 출시 공개 (확정 패키지)</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-0119.jpg" loading="lazy" alt=""></span></a>
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e811988a9f14fdf1b2eed" target="_blank" rel="noopener" data-row="draft-0114">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">1/14</span><span class="cap-cat pill pill-edu">제품 연구</span></span><span class="cap-en">Lift it. Look at the sheet.</span><span class="cap-ko">시트, 제형 클로즈업 1</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-0114.jpg" loading="lazy" alt=""></span></a>
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e817f8092cb7de101a731" target="_blank" rel="noopener" data-row="draft-0112">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">1/12</span><span class="cap-cat pill pill-sale">공지</span></span><span class="cap-en">Now available.</span><span class="cap-ko">마스크팩 홍보 (출시 후)</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-0112.jpg" loading="lazy" alt=""></span></a>
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e818bafddee4dc6df2dc8" target="_blank" rel="noopener" data-row="draft-0107">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">1/7</span><span class="cap-cat pill pill-doctor">의사 영상</span></span><span class="cap-en">We asked one question.</span><span class="cap-ko">시그니처 1: 의사, 클리닉 (인터뷰)</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-0107.jpg" loading="lazy" alt=""></span></a>
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e81a89088d9ea9c54e501" target="_blank" rel="noopener" data-row="draft-0105">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">1/5</span><span class="cap-cat pill pill-edu">제품 연구</span></span><span class="cap-en">One pouch. One sheet. 30 g.</span><span class="cap-ko">마스크팩 제품컷 2 (확정 패키지, 박스)</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-0105.jpg" loading="lazy" alt=""></span></a>
+<a class="tile tile-draft" href="https://app.notion.com/p/4217195a2a6e81e6a4bde3ff49d2269e" target="_blank" rel="noopener" data-row="draft-1231">
+<span class="tile-cap"><span class="cap-head"><span class="cap-date">12/31</span><span class="cap-cat pill pill-seasonal">기념일</span></span><span class="cap-en">365 days. How many were visits?</span><span class="cap-ko">연말, 새해 인사</span></span>
+<span class="tile-flag">가안</span>
+<span class="tile-img"><img src="img/draft-1231.jpg" loading="lazy" alt=""></span></a>
 <a class="tile" href="https://app.notion.com/p/4217195a2a6e81888b73cc2134ae65c0" target="_blank" rel="noopener" data-row="post-12">
 <span class="tile-cap">
   <span class="cap-head"><span class="cap-date">12/29</span><span class="cap-cat pill pill-brand">슬로건</span></span>
